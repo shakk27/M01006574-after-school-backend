@@ -2,3 +2,4 @@
 # After School Back-End API
 ## Built with Node.js and Express.js
 ## Connects to MongoDB Atlas database
+## Provides REST endpoints for lessons and orders
